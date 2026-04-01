@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sunset Run</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #0d0503;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      overflow: hidden;
+      font-family: 'Courier New', monospace;
+    }
+    canvas {
+      display: block;
+      border: 2px solid #a0400a;
+      box-shadow: 0 0 40px #ff6a00aa, 0 0 80px #c23b0055;
+    }
+    #hud {
+      width: 800px;
+      display: flex;
+      justify-content: space-between;
+      color: #ffb347;
+      font-size: 14px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 6px 4px;
+      text-shadow: 0 0 8px #ff6a00;
+    }
+  </style>
+</head>
+<body>
+  <div id="hud">
+    <span id="score-display">Score: 0</span>
+    <span id="title-display">✦ Sunset Run ✦</span>
+    <span id="lives-display">Lives: 3</span>
+  </div>
+  <canvas id="game" width="800" height="450"></canvas>
+  <script src="game.js"></script>
+</body>
+</html>
